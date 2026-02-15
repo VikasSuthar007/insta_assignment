@@ -15,7 +15,9 @@ body {
   position: absolute;
   display: flex;
   flex-direction: column;
+  justify-content: space-between;
   padding: 8px 12px 20px 12px;
+  min-height: 100vh;
 }
 
 .sidebar_nav .nav_top {
@@ -25,10 +27,20 @@ body {
   justify-content: center;
 }
 
+.nav_mid > div {
+  padding: 16px;
+  border-radius: 6px;
+}
+
+.nav_mid > div:hover {
+  background-color: #25282c;
+  transition: 0.2s ease-in-out;
+  cursor: pointer;
+}
+
 .nav_mid .home {
   display: flex;
   flex-direction: row;
-  padding: 12px;
 }
 
 .nav_mid .nav_text {
@@ -44,45 +56,66 @@ body {
 .nav_mid .Reels {
   display: flex;
   flex-direction: row;
-  padding: 12px;
 }
 
 .nav_mid .Messages {
   display: flex;
   flex-direction: row;
-  padding: 12px;
 }
 
 .nav_mid .Search {
   display: flex;
   flex-direction: row;
-  padding: 12px;
 }
 
 .nav_mid .Explore {
   display: flex;
   flex-direction: row;
-  padding: 12px;
 }
 
 .nav_mid .Notification {
   display: flex;
   flex-direction: row;
-  padding: 12px;
 }
 
 .nav_mid .Create {
   display: flex;
   flex-direction: row;
-  padding: 12px;
 }
 
 .nav_mid .Profile {
   display: flex;
   flex-direction: row;
-  padding: 12px;
 }
 
 .nav_mid .Profile img {
   border-radius: 50%;
+}
+
+.bottom_nav {
+  display: flex;
+  flex-direction: column;
+}
+
+.bottom_nav > div {
+  padding: 16px;
+}
+
+.bottom_nav > div:hover {
+  background-color: #25282c;
+}
+
+.bottom_nav .nav_text {
+  font-size: 16px;
+  line-height: 146%;
+  padding: 4px 0 0 16px;
+}
+.bottom_nav .More {
+  display: flex;
+  flex-direction: row;
+}
+
+.bottom_nav .Also {
+  display: flex;
+  flex-direction: row;
 }
