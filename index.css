@@ -1,0 +1,88 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: #0c1014;
+  color: #ffffff;
+  font-family: Inter;
+}
+
+.sidebar_nav {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  padding: 8px 12px 20px 12px;
+}
+
+.sidebar_nav .nav_top {
+  display: flex;
+  height: 48px;
+  width: 48px;
+  justify-content: center;
+}
+
+.nav_mid .home {
+  display: flex;
+  flex-direction: row;
+  padding: 12px;
+}
+
+.nav_mid .nav_text {
+  font-size: 16px;
+  line-height: 146%;
+  padding: 4px 0 0 16px;
+}
+
+.nav_mid .Nav_icons {
+  width: 24px;
+}
+
+.nav_mid .Reels {
+  display: flex;
+  flex-direction: row;
+  padding: 12px;
+}
+
+.nav_mid .Messages {
+  display: flex;
+  flex-direction: row;
+  padding: 12px;
+}
+
+.nav_mid .Search {
+  display: flex;
+  flex-direction: row;
+  padding: 12px;
+}
+
+.nav_mid .Explore {
+  display: flex;
+  flex-direction: row;
+  padding: 12px;
+}
+
+.nav_mid .Notification {
+  display: flex;
+  flex-direction: row;
+  padding: 12px;
+}
+
+.nav_mid .Create {
+  display: flex;
+  flex-direction: row;
+  padding: 12px;
+}
+
+.nav_mid .Profile {
+  display: flex;
+  flex-direction: row;
+  padding: 12px;
+}
+
+.nav_mid .Profile img {
+  border-radius: 50%;
+}
