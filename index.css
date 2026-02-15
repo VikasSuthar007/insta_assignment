@@ -18,6 +18,7 @@ body {
   justify-content: space-between;
   padding: 8px 12px 20px 12px;
   min-height: 100vh;
+  width: 240px;
 }
 
 .sidebar_nav .nav_top {
@@ -27,9 +28,16 @@ body {
   justify-content: center;
 }
 
+.sidebar_nav .nav_top:hover {
+  background-color: #25282c;
+  transition: 0.2s ease-in-out;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
 .nav_mid > div {
-  padding: 16px;
-  border-radius: 6px;
+  border-radius: 8px;
+  margin: 6px 0;
 }
 
 .nav_mid > div:hover {
@@ -46,11 +54,13 @@ body {
 .nav_mid .nav_text {
   font-size: 16px;
   line-height: 146%;
-  padding: 4px 0 0 16px;
+  padding: 4px 0 0 12px;
+  align-content: center;
 }
 
 .nav_mid .Nav_icons {
   width: 24px;
+  margin: 12px;
 }
 
 .nav_mid .Reels {
@@ -61,6 +71,18 @@ body {
 .nav_mid .Messages {
   display: flex;
   flex-direction: row;
+  position: relative;
+}
+
+.nav_mid .Messages .notification {
+  position: absolute;
+  background-color: #ff3040;
+  border: 1px solid #0c1014;
+  border-radius: 50%;
+  padding: 1px 5px 1px 4px;
+  left: 24px;
+  top: 6px;
+  font-size: 12px;
 }
 
 .nav_mid .Search {
@@ -99,6 +121,8 @@ body {
 
 .bottom_nav > div {
   padding: 16px;
+  margin: 6px 0;
+  border-radius: 8px;
 }
 
 .bottom_nav > div:hover {
@@ -108,7 +132,7 @@ body {
 .bottom_nav .nav_text {
   font-size: 16px;
   line-height: 146%;
-  padding: 4px 0 0 16px;
+  padding: 4px 0 0 12px;
 }
 .bottom_nav .More {
   display: flex;
@@ -118,4 +142,121 @@ body {
 .bottom_nav .Also {
   display: flex;
   flex-direction: row;
+}
+
+.container {
+  height: 100vh;
+  margin: 0 16%;
+  display: flex;
+  flex-direction: column;
+  padding: 30px 20px 0;
+}
+
+.profile_detail {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+}
+.profile_detail .profile_content {
+  display: flex;
+}
+.profile_detail .profile_content .profile img {
+  height: 165px;
+  margin-right: 28px;
+}
+
+.content {
+  margin: 16px 0;
+}
+.content .line_one {
+  display: flex;
+}
+
+.content .line_one p {
+  font-size: 24px;
+  font-weight: 700;
+  display: flex;
+}
+
+.content .line_one .verify {
+  width: 18px;
+  margin: 0 0 0 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.content .line_one .verify img {
+  width: 16px;
+}
+.content .line_one .Options {
+  padding: 8px;
+}
+
+.content .line_one .Options img {
+  width: 16px;
+}
+
+.content .line_two {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.content .line_three {
+  font-size: 14px;
+  font-weight: 300;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.content .line_three span {
+  font-weight: 400;
+  margin-right: 4px;
+}
+
+.links .link_one {
+  display: flex;
+  flex-direction: column;
+}
+
+.links .link_one .title {
+  font-size: 14px;
+  font-weight: 300;
+  color: #a8a8a8;
+}
+
+.links .link_one .sub_text {
+  font-size: 14px;
+  font-weight: 400;
+  text-decoration: none;
+  color: inherit;
+  padding-top: 4px;
+}
+
+.links .link_two {
+  display: flex;
+  margin-top: 10px;
+}
+
+.links .link_two .linkdin a {
+  display: flex;
+  text-decoration: none;
+  gap: 6px;
+  color: #85a1ff;
+  font-size: 14px;
+  font-weight: 400;
+  justify-content: center;
+}
+
+.links .link_two .linkdin a:hover {
+  text-decoration: underline;
+}
+
+.links .link_two .thred a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+  padding-left: 16px;
 }
